@@ -1,0 +1,26 @@
+{
+  "name": "ferry-board",
+  "version": "1.4.0",
+  "private": true,
+  "description": "渡口船期牌：今日船期、潮汐提醒和码头须知",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "analyze": "vue-cli-service build --report",
+    "affected": "node scripts/affected.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "core-js": "^3.37.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "~5.0.8",
+    "@vue/cli-service": "~5.0.8"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
